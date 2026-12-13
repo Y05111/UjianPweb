@@ -12,7 +12,6 @@ export default function SummaryCards({ totalIncome, totalExpense, balance }) {
           <div className={`card-value ${balance < 0 ? 'negative' : ''}`}>
             {formatRupiah(balance)}
           </div>
-          <div className="card-hint">Pemasukan dikurangi pengeluaran</div>
         </div>
 
         <div className="summary-card income-card">
@@ -21,7 +20,6 @@ export default function SummaryCards({ totalIncome, totalExpense, balance }) {
             Total Pemasukan
           </div>
           <div className="card-value income-text">{formatRupiah(totalIncome)}</div>
-          <div className="card-hint">Akumulasi dana masuk</div>
         </div>
 
         <div className="summary-card expense-card">
@@ -30,7 +28,6 @@ export default function SummaryCards({ totalIncome, totalExpense, balance }) {
             Total Pengeluaran
           </div>
           <div className="card-value expense-text">{formatRupiah(totalExpense)}</div>
-          <div className="card-hint">Akumulasi dana keluar</div>
         </div>
       </div>
 
