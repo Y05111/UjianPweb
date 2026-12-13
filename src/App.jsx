@@ -72,12 +72,7 @@ export default function App() {
           </div>
           <div>
             <h1 className="brand-title">DompetKu</h1>
-            <p className="brand-subtitle">Aplikasi Pencatat Keuangan Pribadi (ReactJS + LocalStorage)</p>
           </div>
-        </div>
-        <div className="storage-pill" title="Data otomatis tersimpan di browser">
-          <span className="storage-dot" />
-          LocalStorage Aktif
         </div>
       </header>
 
@@ -106,7 +101,6 @@ export default function App() {
       </main>
 
       <footer className="app-footer">
-        <p>Tugas Akhir Pemrograman Web • Implementasi ReactJS, CSS Modern &amp; CRUD LocalStorage</p>
       </footer>
 
       {editingTx && (
